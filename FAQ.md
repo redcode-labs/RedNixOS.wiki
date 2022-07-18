@@ -7,3 +7,7 @@ RedNixOS was heavily influenced by other projects besides **RedNix**, such as [n
 
 ## How often will you update the upstream?
 We will try to keep it updated nearly as often as mainstream NixOS, using this as a chance to add some packages and bump the version numbers as well. Currently available Kali packages for nixpkgs are constantly listed by the [nix-security-box website](https://fabaff.github.io/nix-security-box/), as well as [this issue](https://github.com/NixOS/nixpkgs/issues/81418) and [this website](https://jjjollyjim.github.io/arewehackersyet/index.html).
+
+## Contributing
+
+Pull requests welcome. From different packages, through cosmetic tweaks to usability features.
